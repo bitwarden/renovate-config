@@ -26,15 +26,15 @@ Repos that must not pin extend `non-pinned` directly. Find consumers by searchin
 
 ## Which file to edit
 
-| The change should apply to…                   | Edit               |
-| --------------------------------------------- | ------------------ |
-| Everyone, pinned and non-pinned               | `non-pinned.json`  |
-| Only consumers of the default (pinned) preset | `default.json`     |
-| A BRE-owned datasource or manager carve-out   | `pin-actions.json` |
+| The change should apply to…                           | Edit               |
+| ----------------------------------------------------- | ------------------ |
+| Everyone, pinned and non-pinned                       | `non-pinned.json`  |
+| Only consumers of the default (pinned) preset         | `default.json`     |
+| A Build Tooling-owned datasource or manager carve-out | `pin-actions.json` |
 
 Pick the narrowest layer that satisfies the request, but note that a narrow file is not the same as a narrow reach. `pin-actions.json` is the smallest file here and still reaches everyone through `non-pinned`.
 
-`pin-actions.json` is owned by `@bitwarden/dept-bre`; everything else defaults to `@bitwarden/dept-architecture`. Touching it pulls in a different reviewer.
+`pin-actions.json` is owned by `@bitwarden/team-build-tooling`; everything else defaults to `@bitwarden/dept-architecture`. Touching it pulls in a different reviewer.
 
 ## Renovate version
 
